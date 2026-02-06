@@ -1,0 +1,7 @@
+# Environment files
+**/.env
+**/.env.*
+
+# Claude folders
+**/.claude/
+env/
